@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="Streaming">
+        <ListPreference
+            app:defaultValue="h264"
+            app:entries="@array/codec_entries"
+            app:entryValues="@array/codec_values"
+            app:key="video_codec"
+            app:title="Codec de Vídeo" />
+
+        <ListPreference
+            app:defaultValue="1080p"
+            app:entries="@array/resolution_entries"
+            app:entryValues="@array/resolution_values"
+            app:key="resolution"
+            app:title="Resolução" />
+
+        <SeekBarPreference
+            app:defaultValue="20"
+            app:key="bitrate"
+            app:max="100"
+            app:min="1"
+            app:title="Bitrate Máximo (Mbps)" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Telemetria">
+        <SwitchPreferenceCompat
+            app:defaultValue="false"
+            app:key="enable_telemetry"
+            app:title="Ativar Telemetria" />
+    </PreferenceCategory>
+
+</PreferenceScreen>
